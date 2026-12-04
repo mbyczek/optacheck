@@ -16,6 +16,11 @@
           "version": "1.15.1",
           "update_link": "https://raw.githubusercontent.com/mbyczek/optacheck/main/opta-checker-1.15.1.xpi",
           "update_hash": "sha256:09ca6e83f1c6b4928526c404a1e02de3bc75628168b24248aea1cae28282b35e"
+        },
+        {
+          "version": "1.15.2",
+          "update_link": "https://raw.githubusercontent.com/mbyczek/optacheck/main/opta-checker-1.15.2.xpi",
+          "update_hash": "sha256:7cf1a364e4bfc45d95b7c032214b4bf2bc5069be5b3adc6cf11c5a2a61080971"
         }
       ]
     }
