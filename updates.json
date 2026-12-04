@@ -1,1 +1,13 @@
-{"addons": {}}
+{
+  "addons": {
+    "opta-checker@mateusz-byczek": {
+      "updates": [
+        {
+          "version": "1.14.3",
+          "update_link": "https://raw.githubusercontent.com/mbyczek/optacheck/main/opta-checker-1.14.3.xpi",
+          "update_hash": "sha256:b6ee9eef5262d95eecad9e95760705e0fdf51de8253d296e8fdab994f0ab89f4"
+        }
+      ]
+    }
+  }
+}
